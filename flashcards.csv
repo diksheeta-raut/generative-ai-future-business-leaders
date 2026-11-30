@@ -1,0 +1,56 @@
+How does machine learning function within educational technology platforms?,"It analyzes student performance data to detect learning patterns, make predictions, and recommend targeted topics for practice."
+"AI systems that create entirely new material such as explanations, quiz questions, text, or images belong to which category?",Generative AI
+How does computer vision technology contribute to accessibility in education?,"It allows computers to analyze visual inputs, supporting document recognition, visual learning aids, and assistive technologies."
+How does an AI learning platform adapt when a student struggles with a specific topic like mathematics?,"It identifies specific errors, simplifies explanations, provides targeted practice exercises, and incrementally increases difficulty."
+What is a primary pedagogical advantage of AI-powered virtual tutors over conventional classroom instruction?,"They offer immediate, step-by-step learning assistance and practice outside regular classroom hours at any time."
+Why should human teachers retain final oversight over subjective student assessments even when automated grading tools are available?,"To ensure evaluation fairness, accurate context interpretation, and nuanced feedback that automated tools cannot guarantee."
+What types of instructional materials can smart content creation AI tools rapidly generate for educators?,"Presentation outlines, study guides, notes, summaries, flashcards, and customized quiz question papers."
+How does AI technology facilitate education in multilingual countries like India?,"By translating study materials into regional languages, clarifying difficult vocabulary, and supporting pronunciation practice."
+Which AI feature enables visually impaired students to consume written study materials independently?,Text-to-speech conversion
+Which assistive technology feature benefits hearing-impaired students during online video lectures?,Automatic speech-to-text captions
+"According to the OECD TALIS 2024 findings, what are the two most common tasks teachers perform using AI?",Summarizing complex topics and generating structured lesson plans.
+"In Google NotebookLM, what unique workflow allows students to generate grounded study materials?","Uploading source documents to generate custom summaries, revision questions, study guides, and audio overviews."
+How does the AI tutor Khanmigo guide student learning differently from standard conversational chatbots?,"It provides structured, guided tutoring that prompts students to think through problems rather than giving direct answers."
+What cognitive drawback occurs when students become overly dependent on AI for completing homework and problem-solving?,"Reduced independent critical thinking, diminished problem-solving practice, lower creativity, and weaker conceptual understanding."
+What policy step should educational institutions take to address AI-driven plagiarism and academic dishonesty?,Establish clear guidelines for acceptable AI use and evaluate students on their demonstrated personal understanding.
+Why is cross-verification against textbooks and academic journals necessary when studying with AI tools?,"Generative AI tools occasionally produce incorrect, outdated, or misleading factual information."
+What primary security precaution should users observe when interacting with public AI platforms?,"Avoid uploading sensitive personal data, confidential college documents, private research, or examination records."
+How does the digital divide create educational inequity in the context of AI tools?,"Students lacking high-speed internet, capable devices, or paid AI subscriptions cannot access the same learning advantages."
+Why is replacing human interaction with excessive AI usage harmful to holistic education?,"Education requires interpersonal communication, teamwork, emotional development, and social relationships with peers and mentors."
+How can AI support digital learning initiatives for students residing in remote or rural areas of India?,"By delivering accessible online study materials, localized language translation, and self-paced practice exercises."
+Are Indian digital platforms like DIKSHA and SWAYAM exclusively AI-based programs?,"No, they are broader government initiatives supporting digital education and access to learning resources across India."
+How might Virtual Reality (VR) combine with AI to enhance future learning environments?,"By creating immersive simulations for exploring historical sites, conduct scientific experiments, and visual concepts."
+"According to research from the OECD Digital Education Outlook 2026, why does completing a task with AI not equal subject mastery?",Using AI to generate a correct solution does not guarantee that the student underwent the internal cognitive process to learn the concept.
+What human-centered core principles does UNESCO emphasize for AI deployment in education?,"Protecting learner privacy, preserving human autonomy, and ensuring AI usage aligns with age-appropriate educational needs."
+What is the key functional capability of Lottie AI?,"Converting plain-language text prompts directly into fully editable, vector-based motion animations."
+"In digital animation design, what function do Motion Tokens perform?",They bind dynamic animation properties directly to real-time data inputs.
+"Compared to standard GIF animation files, how much smaller is the dotLottie file format?",Approximately 90% smaller.
+How does the file size of dotLottie compare to standard Lottie JSON files?,"dotLottie is significantly more compact, offering smaller file sizes than traditional Lottie JSON files."
+Which open-source vector rendering engine helped resolve critical performance bottlenecks for Canva's platform?,ThorVG
+What key feature does the Motion Copilot tool provide for animators?,"It generates smooth, automated keyframes based on written descriptions of desired motion."
+What action does the Prompt to Vector tool perform in vector design software?,"It generates high-quality vector graphics from text prompts, making them ready for immediate animation."
+What is the purpose of the Raster to Vector plugin in tools like Figma?,"It converts static raster image files into editable, scalable vector graphics."
+How does the Prompt to Themes feature streamline vector animation styling?,"It generates dark, light, and custom branded color theme variations within a single animation file."
+What technical advantages do lightweight Lottie vector animations provide for web application performance?,"Faster page load speeds, lower bandwidth usage, enhanced user engagement, and improved SEO performance rankings."
+The educational practice of tailoring instruction pace and material to an individual's specific needs is called _____ learning.,personalized
+Software that reads text aloud to assist visually impaired learners relies on _____ technology.,text-to-speech (TTS)
+"The divide in educational equity resulting from unequal access to digital hardware, high-speed internet, and paid AI services is known as the _____ divide.",digital
+What critical skill will students increasingly require to verify AI-generated answers and spot hallucinations?,Critical thinking and digital AI literacy
+Why is comprehensive teacher training essential before introducing AI technology into school curricula?,To ensure educators can effectively integrate AI tools into teaching while maintaining academic standards and ethics.
+"In digital design workflows, what is the role of a Digital Asset Management (DAM) system?","Centralizing, organizing, previewing, and sharing design files, images, and vector animations across team members."
+How do step-by-step AI tutoring prompts promote deeper cognitive processing compared to immediate answer generators?,By asking guiding diagnostic questions that force students to work through the logic themselves.
+What is the primary difference between standard Machine Learning and Generative AI?,"Machine Learning analyzes data to predict or recommend, while Generative AI synthesizes new content like text, images, or code."
+How will real-time automatic translation impact global distance education in the future?,It will allow students to understand live lectures delivered in foreign languages through immediate speech translation and captions.
+Why can relying solely on AI for creative projects limit original student expression?,Students may passively accept algorithmically generated ideas rather than developing their own original concepts.
+What category of academic assignments should NOT be delegated entirely to automated AI grading systems?,Subjective essays and qualitative open-ended responses that require human empathy and nuanced judgment.
+How do gamified language platforms like Duolingo use machine learning algorithms to personalize practice?,By tracking user error patterns and dynamically repeating problematic vocabulary and grammar structures.
+Why must AI educational platforms prioritize user data security and privacy compliance?,"To prevent unauthorized access to sensitive student records, personal information, and institutional data."
+How does Grammarly assist students in improving their academic writing skills?,"By detecting spelling errors, suggesting grammatical corrections, and offering style recommendations to enhance clarity."
+What is the primary function of Google Gemini in an educational research setting?,"Assisting with academic research, concept explanations, idea generation, and structured problem-solving."
+How can AI tools support teachers in differentiating instruction for students at varied learning levels?,By generating multiple explanations of varying complexity for the same underlying concept.
+What student behavior best exemplifies responsible AI usage when completing homework assignments?,"Using AI to explain unfamiliar concepts, verifying the facts independently, and writing the final work original to oneself."
+How do centralized workspace platforms improve collaboration between visual designers and front-end developers?,By enabling direct file integration across tools like Figma and VSCode alongside real-time status updates and comments.
+Why are lightweight animation formats preferred over high-definition video loops on mobile user interfaces?,"They consume minimal storage memory, render smoothly across platforms, and prevent battery drain."
+What is the primary educational goal of using generative AI for smart content creation?,To reduce repetitive administrative preparation time so teachers can spend more direct time engaging with students.
+What is the primary intended role of Artificial Intelligence in educational settings?,"To support teachers and students by making education more accessible, interactive, and personalized—not to replace human educators."
+"Which branch of AI enables computer systems to understand, interpret, and respond to human spoken or written language?",Natural Language Processing (NLP)
